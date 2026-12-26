@@ -1,0 +1,7 @@
+Total Listings = COUNTROWS(restaurants)
+Avg Rating = AVERAGE(restaurants[rating])
+Avg Cost for Two = AVERAGE(restaurants[cost_for_two])
+Online Order % = DIVIDE(CALCULATE([Total Listings],restaurants[online_order]="Yes"),[Total Listings])
+Book Table % = DIVIDE(CALCULATE([Total Listings],restaurants[book_table]="Yes"),[Total Listings])
+Total Votes = SUM(restaurants[votes])
+High Rated % = DIVIDE(CALCULATE([Total Listings],restaurants[rating]>=4),[Total Listings])
